@@ -1,1 +1,0 @@
-![ERD](https://github.com/LinhNguyen2606/react-training/assets/91473355/70aa23d2-c905-40f7-a0b2-1150c942fa64)
